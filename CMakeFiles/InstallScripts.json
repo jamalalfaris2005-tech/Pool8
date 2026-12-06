@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/pool8/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

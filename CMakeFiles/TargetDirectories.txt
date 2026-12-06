@@ -1,0 +1,5 @@
+C:/pool8/build/CMakeFiles/pool8.dir
+C:/pool8/build/CMakeFiles/pool_tests.dir
+C:/pool8/build/CMakeFiles/RUN_TESTS.dir
+C:/pool8/build/CMakeFiles/ALL_BUILD.dir
+C:/pool8/build/CMakeFiles/ZERO_CHECK.dir
